@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="">
+    <title>Alma Pantaneira</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header id="header">
+        <nav>
+            <ul>
+                <li>
+                    <a href="dashboard.html">
+                        <div>
+                            <img src="./src/img/Icones/Dashboard.png" alt="">
+                            <span>Dashboard</span>
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="relatorio.html">
+                        <img src="./src/img/Icones/Relatorios.png" alt="">
+                        <span>Relatorio</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="perfil.html">
+                        <div>
+                            <img src="./src/img/Icones/Perfil.png" alt="">
+                            <span>Perfil</span>
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="login.html">
+                        <img src="./src/img/Icones/Sair.png" alt="">
+                        <span>Sair</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <aside id="menu-lateral">
+        <div>
+            <picture>
+                <img src="./src/img/logo-medicos.png" alt="Logo Alma Pantaneira">
+            </picture>
+        </div>
+        <nav>
+            <ul>
+                <li>
+                    <a href="">
+                        <div>
+                            <img src="./src/img/Icones/Inicio.png" alt="Início">
+                            <span>Inicio</span>
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="">
+                    <div>
+                        <img src="./src/img/Icones/Usuario.png" alt="Usuário">
+                        <span>Usuario</span>
+                    </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="">
+                    <div>
+                        <img src="./src/img/Icones/Doadores.png" alt="Doadores">
+                        <span>Doadores</span>
+                    </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="">
+                    <div>
+                        <img src="./src/img/Icones/Doação.png" alt="Doação">
+                        <span>Doação</span>
+                    </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="">
+                    <div>
+                        <img src="./src/img/Icones/Icon-recibos.png" alt="Despesas">
+                        <span>Despesas</span>
+                    </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="">
+                    <div>
+                        <img src="./src/img/Icones/Fornecedores.png" alt="Fornecedores">
+                        <span>Fornecedores</span>
+                    </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="">
+                    <div>
+                        <img src="./src/img/Icones/Projetos.png" alt="Projetos">
+                        <span>Projetos</span>
+                    </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="">
+                    <div>
+                        <img src="./src/img/Icones/Assinatura.png" alt="Assinatura">
+                        <span>Assinatura</span>
+                    </div>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        <div>
+            <picture>
+                <img src="./src/img/logo-alma-pantaneira.png" alt="Logo Medicos do Pantanal">
+            </picture>
+        </div>
+    </aside>
+    <main>
+        <section>
+            <h1>Dashboard</h1>
+            <h3>Visão geral das doações e despesas</h3>
+            <div id="cards">
+                <article class="card-visao-geral">
+                    <div>
+                        <h3>Total Recebido</h3>
+                        <p>R$ <span>5.250,00</span></p>
+                    </div>
+                    <div>
+                        <img src="" alt="">
+                    </div>
+                </article>
+                <article class="card-visao-geral">
+                    <div >
+                        <h3>Total De Despesas</h3>
+                        <p>R$ <span>5.250,00</span></p>
+                    </div>
+                    <div>
+                        <img src="" alt="">
+                    </div>
+                </article>
+                <article class="card-visao-geral">
+                    <div>
+                        <h3>Total De Deações</h3>
+                        <p><span>144</span></p>
+                    </div>
+                    <div>
+                        <img src="" alt="">
+                    </div>
+                </article>
+                <article class="card-visao-geral">
+                    <div>
+                        <h3>Saldo Geral</h3>
+                        <p>R$ <span>5.250,00</span></p>
+                    </div>
+                    <div>
+                        <img src="" alt="">
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section>
+            <form id="form-filtros">
+                <div>
+                    <label for="periodo">Buscar periodo</label>
+                    <input type="date" id="periodo" name="periodo">
+                </div>
+                <div>
+                    <label for="tipo">Buscar periodo</label>
+                    <select id="tipo" name="tipo" value="0">
+                        <option value="0">Selecione</option>
+                        <option value="1">Doações</option>
+                        <option value="2">Comida</option>
+                        <option value="3">Água</option>
+                        <option value="4">Vaquinha</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="projeto">Buscar periodo</label>
+                    <select id="projeto" name="projeto" value="0">
+                        <option value="0">Selecione</option>
+                        <option value="1">Espedição</option>
+                        <option value="2">Compra de Eletrônicos</option>
+                        <option value="3">Dia das Crianças</option>
+                        <option value="4">Dia das Mulheres</option>
+                    </select>
+                </div>
+                <div>
+                    <button value="submit">Filtar</button>
+                </div>
+            </form>
+        </section>
+        <section id="dashboard">
+            <div id="despesas-categorias">
+
+            </div>
+            <div id="receitas">
+
+            </div>
+
+        </section>
+        <section id="ultimas-doacoes">
+            <h2>Ultimas Doações</h2>
+            <table>
+                <!--Cabeçalho da tabela: titulos das colunas-->
+                <thead>
+                    <tr>
+                        <th>Doador</th>
+                        <th>Tipo</th>
+                        <th>Valor</th>
+                        <th>Data</th>
+                        <th>Ação</th>
+                    </tr>
+
+                </thead>
+                <tbody>
+                <!--Cria uma linha da tabela-->
+                    <tr>
+                        <td>Maria Silva</td>
+                        <td>Pix</td>
+                        <td>R$ 5.000,00</td>
+                        <td>10/03/2026</td>
+                        <td>
+                            <div>
+                                <button>Mostrar</button>
+                                <a href="./editar">Editar</a>
+                                <button>Alterar Status</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Marlon</td>
+                        <td>Pix</td>
+                        <td>R$ 40,00</td>
+                        <td>10/03/2026</td>
+                        <td>
+                            <div>
+                                <button>Mostrar</button>
+                                <a href="./editar">Editar</a>
+                                <button>Alterar Status</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>João Doniak</td>
+                        <td>Pix</td>
+                        <td>R$ 20,00</td>
+                        <td>10/03/2026</td>
+                        <td>
+                            <div>
+                                <button>Mostrar</button>
+                                <a href="./editar">Editar</a>
+                                <button>Alterar Status</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>João Pompeu</td>
+                        <td>Crédito</td>
+                        <td>R$ 500,00</td>
+                        <td>10/03/2026</td>
+                        <td>
+                            <div>
+                                <button>Mostrar</button>
+                                <a href="./editar">Editar</a>
+                                <button>Alterar Status</button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+                <!--Rodapé de tabela-->
+                <tfoot>
+
+                </tfoot>
+            </table>
+        </section>
+
+    </main>
+</body>
+</html>
